@@ -1,0 +1,24 @@
+{
+  "name": "learn",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "node server.mjs",
+    "reset-demo": "node server.mjs --reset-demo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "esbuild": "^0.28.2",
+    "ml-matrix": "^6.15.1",
+    "pg": "^8.23.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
